@@ -5,7 +5,7 @@ import org.jsoup.nodes.Element;
 import org.jsoup.select.Elements;
 import java.util.Scanner;
 
-public class Main {
+public class BookExplorer {
 
     static final String URL = "https://books.toscrape.com/";
     static final int MAX = 20;
